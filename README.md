@@ -33,13 +33,12 @@ The website is crafted using a custom-tailored **Japandi-inspired Design System*
    - Dynamic slide indicators (pagination dots) and next/prev controls.
    - Text overlays featuring staggered entrance animations.
 
-2. **Refined Philosophy & Stats**:
+2. **Refined Philosophy**:
    - An narrative overview of the architecture studio's design principles.
    - A layered visual stack displaying multiple custom renders with an established badge (`Est. 2022`).
-   - Clean statistics counters showing key milestones (120+ Sanctuaries, 15+ Awards, 100% Bespoke).
 
 3. **Curated Services Grid**:
-   - Modern cards for the core service pillars: *Residential Architecture*, *Bespoke Interior Curation*, *Bespoke Furniture Design*, and *Bespoke Turnkey Execution*.
+   - Modern cards for the core service pillars: *Interior Design*, *Landscaping*, *3D Designing*, and *Commercial Projects*.
    - Responsive flex/grid cards with custom SVG iconography and elegant hover states.
 
 4. **Dynamic Spaces Gallery (Portfolio)**:

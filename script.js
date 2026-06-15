@@ -330,65 +330,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     /* ==========================================================================
-       8. TESTIMONIALS SLIDER
-       ========================================================================== */
-    const testSlides = document.querySelectorAll('.testimonial-slide');
-    const testPrevBtn = document.getElementById('testPrev');
-    const testNextBtn = document.getElementById('testNext');
-    const testDotsContainer = document.getElementById('testDots');
-    
-    let currentTestSlide = 0;
-    const testSlideCount = testSlides.length;
-    let testTimer;
-
-    // Generate Dots
-    if (testDotsContainer) {
-        for (let i = 0; i < testSlideCount; i++) {
-            const dot = document.createElement('div');
-            dot.classList.add('dot');
-            if (i === 0) dot.classList.add('active');
-            dot.addEventListener('click', () => goToTestSlide(i));
-            testDotsContainer.appendChild(dot);
-        }
-    }
-
-    const testDots = document.querySelectorAll('#testDots .dot');
-
-    function updateTestSlidePosition() {
-        testSlides.forEach((slide, index) => {
-            slide.classList.remove('active');
-            if (testDots[index]) testDots[index].classList.remove('active');
-        });
-        testSlides[currentTestSlide].classList.add('active');
-        if (testDots[currentTestSlide]) testDots[currentTestSlide].classList.add('active');
-    }
-
-    function goToTestSlide(n) {
-        currentTestSlide = (n + testSlideCount) % testSlideCount;
-        updateTestSlidePosition();
-        resetTestTimer();
-    }
-
-    function nextTestSlide() {
-        goToTestSlide(currentTestSlide + 1);
-    }
-
-    function prevTestSlide() {
-        goToTestSlide(currentTestSlide - 1);
-    }
-
-    function resetTestTimer() {
-        clearInterval(testTimer);
-        testTimer = setInterval(nextTestSlide, 8000); // 8s testimonial cycle
-    }
-
-    if (testNextBtn && testPrevBtn) {
-        testNextBtn.addEventListener('click', nextTestSlide);
-        testPrevBtn.addEventListener('click', prevTestSlide);
-        resetTestTimer();
-    }
-
-    /* ==========================================================================
        9. INTERSECTION OBSERVER FOR SCROLL REVEAL
        ========================================================================== */
     function setupScrollReveal() {
