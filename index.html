@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velocity Architects | Bespoke Interior Design & Premium Architecture</title>
+    <meta name="description"
+        content="Velocity Architects crafts premium, bespoke interior design and architectural concepts. Discover our portfolio of refined, modern, and timeless spaces.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@200;300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css?v=6.0">
+</head>
+
+<body>
+
+    <!-- Custom Premium Cursor -->
+    <div class="custom-cursor" id="customCursor"></div>
+    <div class="custom-cursor-follower" id="customCursorFollower"></div>
+
+    <!-- Navigation Header -->
+    <header class="main-header" id="mainHeader">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-main">VELOCITY</span>
+                <span class="logo-sub">ARCHITECTS</span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#" class="nav-link active" data-section="home">Home</a></li>
+                    <li><a href="#about" class="nav-link" data-section="about">Philosophy</a></li>
+                    <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+                    <li><a href="#portfolio" class="nav-link" data-section="portfolio">Spaces</a></li>
+                    <li><a href="#process" class="nav-link" data-section="process">Our Path</a></li>
+                    <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-cta">
+                <a href="#contact" class="btn btn-outline btn-nav-cta">Get in Touch</a>
+                <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-slider" id="heroSlider">
+                <!-- Slides will be active dynamically -->
+                <div class="slide active"
+                    style="background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.65)), url('Images/Scene 1.jpeg');">
+                    <div class="hero-content">
+                        <span class="hero-subtitle fade-in-up">Harmonious Spaces</span>
+                        <h1 class="hero-title fade-in-up delay-1">Where Timeless Structure Meets Refined Comfort</h1>
+                        <p class="hero-desc fade-in-up delay-2">We construct spaces that celebrate structural purity,
+                            fine craftsmanship, and intentional layout.</p>
+                        <div class="hero-actions fade-in-up delay-3">
+                            <a href="#portfolio" class="btn btn-primary">Explore Spaces</a>
+                            <a href="#about" class="btn btn-text">Our Philosophy <span class="arrow">&rarr;</span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide"
+                    style="background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.65)), url('Images/Scene 2.jpeg');">
+                    <div class="hero-content">
+                        <span class="hero-subtitle">Bespoke Design</span>
+                        <h1 class="hero-title">Crafting Silent Luxury</h1>
+                        <p class="hero-desc">Elegant interiors featuring clean structural geometry, tactile textures,
+                            and natural timber elements.</p>
+                        <div class="hero-actions">
+                            <a href="#portfolio" class="btn btn-primary">Explore Spaces</a>
+                            <a href="#about" class="btn btn-text">Our Philosophy <span class="arrow">&rarr;</span></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide"
+                    style="background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.65)), url('Images/Scene 3.jpeg');">
+                    <div class="hero-content">
+                        <span class="hero-subtitle">Structural Serenity</span>
+                        <h1 class="hero-title">Timeless Minimalist Aesthetics</h1>
+                        <p class="hero-desc">Appreciating spatial balance. Crafted with premium materials, warm
+                            lighting, and breathable layouts.</p>
+                        <div class="hero-actions">
+                            <a href="#portfolio" class="btn btn-primary">Explore Spaces</a>
+                            <a href="#about" class="btn btn-text">Our Philosophy <span class="arrow">&rarr;</span></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slider Controls -->
+            <div class="slider-controls">
+                <button class="slider-btn prev-btn" id="heroPrevBtn" aria-label="Previous Slide">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M15 19l-7-7 7-7" />
+                    </svg>
+                </button>
+                <div class="slider-dots" id="heroSliderDots"></div>
+                <button class="slider-btn next-btn" id="heroNextBtn" aria-label="Next Slide">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M9 5l7 7-7 7" />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Scroll Down Indicator -->
+            <div class="scroll-down-wrapper">
+                <a href="#about" class="scroll-down" aria-label="Scroll Down">
+                    <span class="scroll-line"></span>
+                    <span class="scroll-text">Scroll Down</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Philosophy Section (About) -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-text-column scroll-reveal">
+                        <span class="section-tagline">The Philosophy</span>
+                        <h2 class="section-title">The Art of Architectural Curation</h2>
+                        <div class="about-quote">
+                            "A dialogue between architectural structure and human comfort."
+                        </div>
+                        <p class="about-paragraph">
+                            At **Velocity Architects**, we specialize in designing custom, premium environments that
+                            stand the test of time. We believe that architecture and interior design are not bound to a
+                            single style, but should reflect the unique lifestyle and vision of our clients.
+                        </p>
+                        <p class="about-paragraph">
+                            Our designs prioritize natural light, structural symmetry, rich textures, and exquisite
+                            materials. Every line we draw is intentional, aiming to reduce visual noise and cultivate a
+                            feeling of calm and grounding.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">120+</span>
+                                <span class="stat-label">Sanctuaries Created</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">15+</span>
+                                <span class="stat-label">Design Awards</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">100%</span>
+                                <span class="stat-label">Bespoke Curation</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image-column scroll-reveal delay-2">
+                        <div class="image-stack">
+                            <div class="image-stack-item main-img">
+                                <img src="Images/Scene 5.jpeg" alt="Minimalist Dining Area" loading="lazy">
+                            </div>
+                            <div class="image-stack-item overlay-img">
+                                <img src="Images/Scene 6.jpeg" alt="Serene Lounge Corner" loading="lazy">
+                            </div>
+                            <div class="stack-badge">
+                                <span class="badge-text">Est. 2022</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section services-section bg-secondary">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <span class="section-tagline">Our Expertise</span>
+                    <h2 class="section-title">Cultivating Timeless Architecture</h2>
+                    <p class="section-desc">We offer end-to-end architecture and interior design services that weave
+                        modern comfort with structural elegance.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card scroll-reveal">
+                        <div class="service-icon">
+                            <!-- SVG Architecture Icon -->
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                                <path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6M12 3v5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3 class="service-card-title">Residential Architecture</h3>
+                        <p class="service-card-desc">Bespoke home architecture designed to integrate indoor living with
+                            surrounding nature. Maximized flow, clean structure, and sustainable materials.</p>
+                        <a href="#contact" class="service-link">Contact Us <span class="arrow">&rarr;</span></a>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card scroll-reveal delay-1">
+                        <div class="service-icon">
+                            <!-- SVG Interior Icon -->
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                                <path d="M4 6h16M4 12h16M4 18h10M18 15l3 3-3 3" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3 class="service-card-title">Bespoke Interior Curation</h3>
+                        <p class="service-card-desc">Complete interior redesigns featuring plaster walls, neutral
+                            textiles, organic forms, custom storage, and curated ambient lighting systems.</p>
+                        <a href="#contact" class="service-link">Contact Us <span class="arrow">&rarr;</span></a>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card scroll-reveal delay-2">
+                        <div class="service-icon">
+                            <!-- SVG Bespoke Furniture Icon -->
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                                <path d="M4 19v-4a2 2 0 012-2h12a2 2 0 012 2v4M6 13V5a2 2 0 012-2h8a2 2 0 012 2v8"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3 class="service-card-title">Bespoke Furniture Design</h3>
+                        <p class="service-card-desc">Custom timber joinery, low-profile seating, modular storage
+                            solutions, and hand-selected natural materials tailored exclusively to your space.</p>
+                        <a href="#contact" class="service-link">Contact Us <span class="arrow">&rarr;</span></a>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card scroll-reveal delay-3">
+                        <div class="service-icon">
+                            <!-- SVG Turnkey Icon -->
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                                <path
+                                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3 class="service-card-title">Bespoke Turnkey Execution</h3>
+                        <p class="service-card-desc">End-to-end design supervision, material procurement, construction
+                            oversight, and staging. Sit back while we realize your serene sanctuary.</p>
+                        <a href="#contact" class="service-link">Contact Us <span class="arrow">&rarr;</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="section portfolio-section">
+            <div class="container-fluid">
+                <div class="section-header text-center scroll-reveal">
+                    <span class="section-tagline">Our Work</span>
+                    <h2 class="section-title">Curated Spaces</h2>
+                    <p class="section-desc max-w-600">A showcase of design harmony. Explore our catalog of living rooms,
+                        kitchens, bedrooms, and commercial sanctuaries.</p>
+                </div>
+
+                <!-- Gallery Filters -->
+                <div class="portfolio-filters scroll-reveal">
+                    <button class="filter-btn active" data-filter="all">All Spaces</button>
+                    <button class="filter-btn" data-filter="living">Living Rooms</button>
+                    <button class="filter-btn" data-filter="kitchen">Kitchens & Dining</button>
+                    <button class="filter-btn" data-filter="bedroom">Bedrooms & Lounges</button>
+                    <button class="filter-btn" data-filter="commercial">Commercial</button>
+                </div>
+
+                <!-- Portfolio Grid (Generated dynamically via JS to leverage all 24 Scene images) -->
+                <div class="portfolio-grid" id="portfolioGrid">
+                    <!-- Dynamic Items will be rendered here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Process Section -->
+        <section id="process" class="section process-section bg-secondary">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <span class="section-tagline">How We Work</span>
+                    <h2 class="section-title">The Path to Serenity</h2>
+                    <p class="section-desc">Our design journey is highly collaborative, systematic, and intentional,
+                        ensuring your space is curated to perfection.</p>
+                </div>
+
+                <div class="process-timeline">
+                    <!-- Step 1 -->
+                    <div class="timeline-item scroll-reveal">
+                        <div class="timeline-number">01</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Consultation & Alignment</h3>
+                            <p class="timeline-desc">We sit down in your space or our showroom to understand your
+                                lifestyle, aesthetic requirements, and layout requirements, setting the core blueprint.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="timeline-item scroll-reveal">
+                        <div class="timeline-number">02</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Concept & Materialization</h3>
+                            <p class="timeline-desc">We develop detailed 3D spatial models and curation boards
+                                containing hand-selected timber samples, textured plaster mockups, fabrics, and lighting
+                                ideas.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="timeline-item scroll-reveal">
+                        <div class="timeline-number">03</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Detailing & Procurement</h3>
+                            <p class="timeline-desc">Our architects create detailed execution blueprints, sourcing
+                                custom furniture from premium craftsmen to compile bespoke assets.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="timeline-item scroll-reveal">
+                        <div class="timeline-number">04</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Turnkey Construction & Handover</h3>
+                            <p class="timeline-desc">Our team manages the full construction process, installing wood
+                                paneling, layering materials, configuring custom lighting, and presenting you with a
+                                serene, move-in-ready home.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="section testimonials-section">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <span class="section-tagline">Client Voices</span>
+                    <h2 class="section-title">Living in Harmony</h2>
+                </div>
+
+                <div class="testimonials-slider-container scroll-reveal">
+                    <div class="testimonials-slider" id="testimonialsSlider">
+                        <!-- Slide 1 -->
+                        <div class="testimonial-slide active">
+                            <p class="testimonial-text">"Velocity Architects transformed our apartment into a peaceful
+                                haven. The mix of natural oak wood, raw clay walls, and carefully selected low-profile
+                                furniture brings a sense of absolute calm we didn't know was possible in the city."</p>
+                            <div class="testimonial-author">
+                                <span class="author-name">Evelyn &amp; David K.</span>
+                                <span class="author-location">Residential Client</span>
+                            </div>
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="testimonial-slide">
+                            <p class="testimonial-text">"The level of execution and attention to architectural details
+                                was incredible. They designed custom oak cabinets and selected gorgeous textures that
+                                make our cafe feel highly tactile and deeply relaxing."</p>
+                            <div class="testimonial-author">
+                                <span class="author-name">Marius Lindqvist</span>
+                                <span class="author-location">Owner, Sol Cafe</span>
+                            </div>
+                        </div>
+                        <!-- Slide 3 -->
+                        <div class="testimonial-slide">
+                            <p class="testimonial-text">"Outstanding service from consultation to staging. They respect
+                                light, shadow, and architectural breathing room. Our house now feels like a high-end
+                                luxury resort, yet perfectly functional."</p>
+                            <div class="testimonial-author">
+                                <span class="author-name">Farhana Rahman</span>
+                                <span class="author-location">Private Villa Owner</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-controls">
+                        <button class="test-control-btn prev" id="testPrev" aria-label="Previous Testimonial">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M15 19l-7-7 7-7" />
+                            </svg>
+                        </button>
+                        <div class="testimonial-dots" id="testDots"></div>
+                        <button class="test-control-btn next" id="testNext" aria-label="Next Testimonial">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M9 5l7 7-7 7" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section bg-secondary">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Info Column (Spacious layout) -->
+                    <div class="contact-info-wrapper scroll-reveal">
+                        <div class="info-block">
+                            <span class="info-tag">Get in Touch</span>
+                            <h2 class="section-title">The Studio</h2>
+                            <p class="info-desc font-serif">Harmonizing structure, comfort, and premium architectural
+                                values.</p>
+                        </div>
+
+                        <div class="info-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Office Address</span>
+                                <span class="detail-value">JCX Business Tower, Dhaka, Bangladesh</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Phone</span>
+                                <a href="tel:+8801713212878" class="detail-value hover-link">+880 17 1321 2878</a>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">General Enquiries</span>
+                                <a href="mailto:contact@velocity-architects.com"
+                                    class="detail-value hover-link">contact@velocity-architects.com</a>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Studio Hours</span>
+                                <span class="detail-value">Sun – Thu: 9:00 AM – 6:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map Column -->
+                    <div class="contact-map-column scroll-reveal delay-2">
+                        <span class="info-tag">Studio Location</span>
+                        <h3 class="map-title-heading">Locate Us</h3>
+                        <p class="map-subtitle">Interact with the map below or click the footer to open in Google Maps.
+                        </p>
+
+                        <div class="studio-map-card">
+                            <div class="map-art">
+                                <!-- Real Google Map Embed -->
+                                <iframe
+                                    src="https://maps.google.com/maps?q=JCX%20Business%20Tower,%20Dhaka&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                                    width="100%" height="100%" style="border:0; display:block;" allowfullscreen=""
+                                    loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            </div>
+                            <a href="https://share.google/YvBiW9MyzgjLf6DNd" target="_blank" rel="noopener noreferrer"
+                                class="map-card-footer" aria-label="Open Velocity Architects in Google Maps">
+                                <span>Open in Google Maps</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-main">VELOCITY</span>
+                        <span class="logo-sub">ARCHITECTS</span>
+                    </a>
+                    <p class="footer-quote">Design is not just what it looks like and feels like. Design is how it
+                        breathes.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navigate</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#about">Philosophy</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Spaces</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Velocity Architects. All rights reserved. Premium Architecture &amp; Curation.</p>
+                <p class="signature">Bespoke Simplicity</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="portfolioLightbox" role="dialog" aria-modal="true" aria-label="Image Lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close Lightbox">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
+        <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous Image">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M15 19l-7-7 7-7" />
+            </svg>
+        </button>
+        <div class="lightbox-content">
+            <img class="lightbox-img" id="lightboxImg" src="" alt="">
+            <div class="lightbox-caption">
+                <div class="lightbox-title" id="lightboxTitle">Project Title</div>
+                <div class="lightbox-category" id="lightboxCategory">Category</div>
+            </div>
+        </div>
+        <button class="lightbox-nav next" id="lightboxNext" aria-label="Next Image">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M9 5l7 7-7 7" />
+            </svg>
+        </button>
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
