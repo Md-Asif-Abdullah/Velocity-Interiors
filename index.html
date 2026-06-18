@@ -14,7 +14,7 @@
         href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@200;300;400;500;600;700&display=swap"
         rel="stylesheet">
     <!-- Stylesheet -->
-    <link rel="stylesheet" href="style.css?v=9.0">
+    <link rel="stylesheet" href="style.css?v=11.0">
 </head>
 
 <body>
@@ -38,7 +38,7 @@
                     <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
                     <li><a href="#portfolio" class="nav-link" data-section="portfolio">Spaces</a></li>
                     <li><a href="#process" class="nav-link" data-section="process">Our Path</a></li>
-                    <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+                    <li><a href="#brochure" class="nav-link" data-section="brochure">Brochure</a></li>
                 </ul>
             </nav>
 
@@ -264,6 +264,11 @@
                 <div class="portfolio-grid" id="portfolioGrid">
                     <!-- Dynamic Items will be rendered here -->
                 </div>
+
+                <!-- See More Button Container -->
+                <div class="portfolio-actions-wrapper text-center scroll-reveal" style="margin-top: 50px;" id="portfolioActionsWrapper">
+                    <button class="btn btn-outline" id="btnSeeMore">See More Spaces</button>
+                </div>
             </div>
         </section>
 
@@ -324,6 +329,60 @@
             </div>
         </section>
 
+        <!-- Brochure Section -->
+        <section id="brochure" class="section brochure-section">
+            <div class="container">
+                <div class="brochure-grid">
+                    <div class="brochure-text-column scroll-reveal">
+                        <span class="section-tagline">Exclusive Access</span>
+                        <h2 class="section-title">Velocity Curation Booklet</h2>
+                        <p class="about-paragraph" style="color: rgba(250, 246, 240, 0.75);">
+                            Explore our comprehensive design philosophy, custom structural solutions, and signature color boards in our latest seasonal brochure. Discover how we elevate everyday settings into monuments of silent luxury.
+                        </p>
+                        <ul class="brochure-checklist">
+                            <li class="brochure-check-item">
+                                <svg class="brochure-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                                <span>Curated palette swatches and plaster textures</span>
+                            </li>
+                            <li class="brochure-check-item">
+                                <svg class="brochure-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                                <span>Detailed spatial programming guidelines</span>
+                            </li>
+                            <li class="brochure-check-item">
+                                <svg class="brochure-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"></polyline>
+                                </svg>
+                                <span>Estimated project timeline & budget blueprints</span>
+                            </li>
+                        </ul>
+                        <div class="brochure-actions" style="margin-top: 35px;">
+                            <a href="Velocity%20Interiors%20Brochure.pdf" target="_blank" class="btn btn-outline brochure-download-btn">
+                                <svg class="download-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-right: 10px; width: 18px; height: 18px; vertical-align: middle;">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                                </svg>
+                                Download Brochure
+                            </a>
+                        </div>
+                    </div>
+                    <div class="brochure-image-column scroll-reveal delay-2">
+                        <div class="brochure-mockup">
+                            <div class="brochure-mockup-bg" style="background-image: url('Images/Scene 9.jpeg');"></div>
+                            <div class="brochure-mockup-overlay">
+                                <span class="brochure-mockup-badge">Velocity Curation</span>
+                                <div>
+                                    <span class="brochure-mockup-subtitle">Design &amp; Curation</span>
+                                    <h3 class="brochure-mockup-title">The Collection</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
         <!-- Contact Section -->
         <section id="contact" class="section contact-section bg-secondary">

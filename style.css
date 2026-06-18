@@ -1410,15 +1410,9 @@ h4 {
         height: 60px;
         font-size: 1.3rem;
     }
-}
 
-@media (max-width: 768px) {
-    .section {
-        padding: 80px 0;
-    }
-
+    /* Mobile Header/Nav adjustments triggered at tablet widths */
     .main-header {
-        /* Keep glass design on mobile */
         background-color: rgba(250, 246, 240, 0.15); 
         backdrop-filter: blur(30px);
         -webkit-backdrop-filter: blur(30px);
@@ -1516,6 +1510,12 @@ h4 {
         display: none;
         /* Hide consultation button inside sticky nav on small screen */
     }
+}
+
+@media (max-width: 768px) {
+    .section {
+        padding: 80px 0;
+    }
 
     .form-row {
         grid-template-columns: 1fr;
@@ -1592,5 +1592,173 @@ h4 {
     .portfolio-item.row-span-2 {
         grid-column: auto !important;
         grid-row: auto !important;
+    }
+}
+
+/* ==========================================================================
+   BROCHURE SECTION
+   ========================================================================== */
+.brochure-section {
+    background-color: var(--text-primary); /* Dark Charcoal */
+    color: var(--bg-primary); /* Warm soft cream */
+    position: relative;
+    overflow: hidden;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.brochure-section .section-title {
+    color: var(--bg-primary);
+}
+
+.brochure-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.brochure-text-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.brochure-checklist {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.brochure-check-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brochure-check-icon {
+    width: 20px;
+    height: 20px;
+    color: var(--accent-bronze);
+    flex-shrink: 0;
+}
+
+.brochure-check-item span {
+    font-size: 1.05rem;
+    color: rgba(250, 246, 240, 0.85);
+}
+
+.brochure-download-btn {
+    border-color: rgba(250, 246, 240, 0.3);
+    color: var(--bg-primary);
+}
+
+.brochure-download-btn:hover {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    border-color: var(--bg-primary);
+}
+
+.brochure-image-column {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 3D-effect Brochure Mockup */
+.brochure-mockup {
+    position: relative;
+    width: 100%;
+    max-width: 380px;
+    aspect-ratio: 1 / 1.35;
+    background-color: var(--bg-secondary);
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: var(--transition-smooth);
+    transform: perspective(1000px) rotateY(-15deg) rotateX(5deg);
+}
+
+.brochure-mockup:hover {
+    transform: perspective(1000px) rotateY(-5deg) rotateX(2deg);
+    box-shadow: 0 40px 80px rgba(0, 0, 0, 0.55);
+}
+
+.brochure-mockup-bg {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: transform 1.5s ease;
+}
+
+.brochure-mockup:hover .brochure-mockup-bg {
+    transform: scale(1.05);
+}
+
+.brochure-mockup-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(37, 37, 36, 0.9) 0%, rgba(37, 37, 36, 0.3) 60%, rgba(37, 37, 36, 0.1) 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 35px;
+    z-index: 2;
+}
+
+.brochure-mockup-badge {
+    align-self: flex-start;
+    font-size: 0.75rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--accent-bronze-light);
+    border-bottom: 1px solid var(--accent-bronze);
+    padding-bottom: 4px;
+}
+
+.brochure-mockup-subtitle {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.25em;
+    color: rgba(255, 255, 255, 0.7);
+    display: block;
+    margin-bottom: 5px;
+}
+
+.brochure-mockup-title {
+    font-family: var(--font-heading);
+    font-size: 2.2rem;
+    font-weight: 300;
+    color: var(--white);
+    line-height: 1.2;
+}
+
+/* Responsive adjustments for brochure section */
+@media (max-width: 1024px) {
+    .brochure-grid {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+    
+    .brochure-image-column {
+        order: -1;
+    }
+    
+    .brochure-mockup {
+        transform: none;
+        max-width: 320px;
+    }
+    
+    .brochure-mockup:hover {
+        transform: translateY(-5px);
     }
 }

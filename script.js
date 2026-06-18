@@ -151,39 +151,54 @@ document.addEventListener('DOMContentLoaded', () => {
     // Categorized layout data mapping to all 24 Scene JPEGs
     const portfolioItems = [
         { id: 1, img: 'Scene 1.jpeg', title: 'Metropolitan Penthouse Lounge', category: 'living', size: 'col-span-2' },
-        { id: 2, img: 'Scene 2.jpeg', title: 'Modernist Living Salon', category: 'living', size: '' },
-        { id: 3, img: 'Scene 3.jpeg', title: 'The Terrace Lounge', category: 'living', size: '' },
+        { id: 2, img: 'Scene 2.jpeg', title: 'Modernist Living Salon', category: 'kitchen', size: '' },
+        { id: 3, img: 'Scene 3.jpeg', title: 'The Terrace Lounge', category: 'kitchen', size: '' },
         { id: 4, img: 'Scene 4.jpeg', title: 'Modern Kitchen & Island', category: 'kitchen', size: '' },
-        { id: 5, img: 'Scene 5.jpeg', title: 'Contemporary Minimal Dining', category: 'kitchen', size: '' },
-        { id: 6, img: 'Scene 6.jpeg', title: 'Bespoke Study Alcove', category: 'bedroom', size: 'row-span-2' },
-        { id: 7, img: 'Scene 7.jpeg', title: 'Clay Plaster Bedroom Suite', category: 'bedroom', size: '' },
+        { id: 5, img: 'Scene 5.jpeg', title: 'Contemporary Minimal Dining', category: 'living', size: '' },
+        { id: 6, img: 'Scene 6.jpeg', title: 'Bespoke Study Alcove', category: 'living', size: 'row-span-2' },
+        { id: 7, img: 'Scene 7.jpeg', title: 'Clay Plaster Bedroom Suite', category: 'living', size: '' },
         { id: 8, img: 'Scene 8.jpeg', title: 'Warm Sand Living Salon', category: 'living', size: '' },
-        { id: 9, img: 'Scene 9.jpeg', title: 'Bespoke Oak Living Space', category: 'living', size: 'col-span-2' },
+        { id: 9, img: 'Scene 9.jpeg', title: 'Bespoke Oak Living Space', category: 'kitchen', size: 'col-span-2' },
         { id: 10, img: 'Scene 10.jpeg', title: 'Refined Oak Dining Room', category: 'kitchen', size: '' },
         { id: 11, img: 'Scene 11.jpeg', title: 'Minimalist Kitchen Cabinets', category: 'kitchen', size: '' },
-        { id: 12, img: 'Scene 12.jpeg', title: 'Timber Bedstead Sanctuary', category: 'bedroom', size: '' },
-        { id: 13, img: 'Scene 13.jpeg', title: 'Linen Curation Bed Suite', category: 'bedroom', size: '' },
-        { id: 14, img: 'Scene 14.jpeg', title: 'Creative Co-Working Studio', category: 'commercial', size: 'col-span-2' },
-        { id: 15, img: 'Scene 15.jpeg', title: 'Low-Profile Floor Seating', category: 'living', size: '' },
-        { id: 16, img: 'Scene 16.jpeg', title: 'Raw Stone & Walnut Kitchen', category: 'kitchen', size: '' },
-        { id: 17, img: 'Scene 17.jpeg', title: 'The Morning Sun Breakfast Bar', category: 'kitchen', size: '' },
+        { id: 12, img: 'Scene 12.jpeg', title: 'Timber Bedstead Sanctuary', category: 'kitchen', size: '' },
+        { id: 13, img: 'Scene 13.jpeg', title: 'Linen Curation Bed Suite', category: 'kitchen', size: '' },
+        { id: 14, img: 'Scene 14.jpeg', title: 'Creative Co-Working Studio', category: 'bedroom', size: 'col-span-2' },
+        { id: 15, img: 'Scene 15.jpeg', title: 'Low-Profile Floor Seating', category: 'bedroom', size: '' },
+        { id: 16, img: 'Scene 16.jpeg', title: 'Raw Stone & Walnut Kitchen', category: 'bedroom', size: '' },
+        { id: 17, img: 'Scene 17.jpeg', title: 'The Morning Sun Breakfast Bar', category: 'bedroom', size: '' },
         { id: 18, img: 'Scene 18.jpeg', title: 'Minimal Oak Walk-in Wardrobe', category: 'bedroom', size: '' },
-        { id: 19, img: 'Scene 19.jpeg', title: 'Serene Architecture Studio', category: 'commercial', size: '' },
-        { id: 20, img: 'Scene 20.jpeg', title: 'Paper Lantern Living Lounge', category: 'living', size: '' },
-        { id: 21, img: 'Scene 21.jpeg', title: 'Earth Tones Reading Pavilion', category: 'living', size: '' },
-        { id: 22, img: 'Scene 22.jpeg', title: 'Linear Oak Prep Kitchen', category: 'kitchen', size: '' },
-        { id: 23, img: 'Scene 23.jpeg', title: 'Acoustic Solace Bedroom', category: 'bedroom', size: '' },
-        { id: 24, img: 'Scene 24.jpeg', title: 'Velocity Premium Lounge', category: 'commercial', size: 'col-span-2' }
+        { id: 19, img: 'Scene 19.jpeg', title: 'Serene Architecture Studio', category: 'bedroom', size: '' },
+        { id: 20, img: 'Scene 20.jpeg', title: 'Paper Lantern Living Lounge', category: 'bedroom', size: '' },
+        { id: 21, img: 'Scene 21.jpeg', title: 'Earth Tones Reading Pavilion', category: 'bedroom', size: '' },
+        { id: 22, img: 'Scene 22.jpeg', title: 'Linear Oak Prep Kitchen', category: 'living', size: '' },
+        { id: 23, img: 'Scene 23.jpeg', title: 'Acoustic Solace Bedroom', category: 'living', size: '' },
+        { id: 24, img: 'Scene 24.jpeg', title: 'Velocity Premium Lounge', category: 'commercial', size: 'col-span-2' },
+        { id: 25, img: 'share-Trip/Screenshot 2026-06-18 073911.png', title: 'ShareTrip HQ Reception Lounge', category: 'commercial', size: 'col-span-2' },
+        { id: 26, img: 'share-Trip/Screenshot 2026-06-18 073926.png', title: 'ShareTrip Corporate Workspaces', category: 'commercial', size: '' },
+        { id: 27, img: 'share-Trip/Screenshot 2026-06-18 073938.png', title: 'ShareTrip Collaborative Hub', category: 'commercial', size: '' },
+        { id: 28, img: 'share-Trip/Screenshot 2026-06-18 073957.png', title: 'ShareTrip Executive Suite', category: 'commercial', size: '' },
+        { id: 29, img: 'share-Trip/Screenshot 2026-06-18 074011.png', title: 'ShareTrip Discussion Zone', category: 'commercial', size: 'row-span-2' },
+        { id: 30, img: 'share-Trip/Screenshot 2026-06-18 074028.png', title: 'ShareTrip Cafeteria & Breakroom', category: 'commercial', size: '' },
+        { id: 31, img: 'share-Trip/Screenshot 2026-06-18 074047.png', title: 'ShareTrip Quiet Focus Studio', category: 'commercial', size: 'col-span-2' }
     ];
 
     // Keep track of filtered items for Lightbox
     let filteredItems = [...portfolioItems];
+    let renderedItems = []; // List of currently visible items
+    
+    const INITIAL_LIMIT = 12;
+    let itemsLimit = INITIAL_LIMIT;
 
     function renderPortfolio() {
         if (!portfolioGrid) return;
         portfolioGrid.innerHTML = '';
         
-        filteredItems.forEach((item, index) => {
+        // Slice items based on the current limit
+        const itemsToRender = filteredItems.slice(0, itemsLimit);
+        renderedItems = itemsToRender;
+        
+        itemsToRender.forEach((item, index) => {
             const html = `
                 <div class="portfolio-item ${item.size} scroll-reveal" data-id="${item.id}" data-index="${index}">
                     <div class="portfolio-img-container">
@@ -197,6 +212,16 @@ document.addEventListener('DOMContentLoaded', () => {
             `;
             portfolioGrid.insertAdjacentHTML('beforeend', html);
         });
+
+        // Toggle See More button visibility
+        const seeMoreWrapper = document.getElementById('portfolioActionsWrapper');
+        if (seeMoreWrapper) {
+            if (filteredItems.length > itemsLimit) {
+                seeMoreWrapper.style.display = 'block';
+            } else {
+                seeMoreWrapper.style.display = 'none';
+            }
+        }
 
         // Re-observe dynamic scroll-reveal elements
         setupScrollReveal();
@@ -224,7 +249,7 @@ document.addEventListener('DOMContentLoaded', () => {
     renderPortfolio();
 
     /* ==========================================================================
-       6. PORTFOLIO FILTERING LOGIC
+       6. PORTFOLIO FILTERING LOGIC & SEE MORE
        ========================================================================== */
     const filterButtons = document.querySelectorAll('.filter-btn');
 
@@ -242,6 +267,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 filteredItems = portfolioItems.filter(item => item.category === filterValue);
             }
 
+            // Reset pagination limit on filter switch
+            itemsLimit = INITIAL_LIMIT;
+
             // Animate Grid update
             portfolioGrid.style.opacity = 0;
             setTimeout(() => {
@@ -250,6 +278,16 @@ document.addEventListener('DOMContentLoaded', () => {
             }, 300);
         });
     });
+
+    // See More click event listener
+    const btnSeeMore = document.getElementById('btnSeeMore');
+    if (btnSeeMore) {
+        btnSeeMore.addEventListener('click', () => {
+            // Reveal all filtered items
+            itemsLimit = filteredItems.length;
+            renderPortfolio();
+        });
+    }
 
     /* ==========================================================================
        7. LIGHTBOX MODAL GALLERY
@@ -275,7 +313,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function openLightbox(index) {
-        const item = filteredItems[index];
+        const item = renderedItems[index];
         if (!item) return;
 
         lightboxImg.src = `Images/${item.img}`;
@@ -295,8 +333,8 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function navigateLightbox(dir) {
-        activeIndex = (activeIndex + dir + filteredItems.length) % filteredItems.length;
-        const item = filteredItems[activeIndex];
+        activeIndex = (activeIndex + dir + renderedItems.length) % renderedItems.length;
+        const item = renderedItems[activeIndex];
         if (!item) return;
 
         lightboxImg.style.opacity = 0;
